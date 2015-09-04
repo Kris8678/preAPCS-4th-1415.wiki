@@ -1,0 +1,1 @@
+The algorithmic art I would make would just be something that I think is cool I wouldn't necessarily Pick on theme I would just experiment with a bunch of different things in order to get familiar with it. I would probably try to make it quite colorful but not too colorful to the point that it just looks like a mess.
